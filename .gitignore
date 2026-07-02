@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.Python
+
+Database/tracker.db
+Logs/*.log
+
+.venv/
+venv/
+env/
+build/
+dist/
+*.spec
